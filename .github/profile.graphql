@@ -1,0 +1,16 @@
+query($owner: String!, $cursor: String) {
+  user(login: $owner) {
+    repositories(first: 100, after: $cursor, privacy: PUBLIC, ownerAffiliations: OWNER) {
+      pageInfo { hasNextPage endCursor }
+      nodes {
+        name
+        isFork
+        stargazerCount
+        forkCount
+        primaryLanguage { name }
+        latestRelease { tagName publishedAt url }
+        defaultBranchRef { target { ... on Commit { committedDate url } } }
+      }
+    }
+  }
+}

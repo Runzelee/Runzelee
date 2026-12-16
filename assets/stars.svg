@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="72" viewBox="0 0 148 72">
+  <style>text{font-family:Arial,sans-serif;fill:#505d70}@media(prefers-color-scheme:dark){text{fill:#b5c1d1}}</style>
+  <rect width="148" height="72" rx="10" fill="#d99a20" fill-opacity=".095"/>
+  <path transform="translate(44 13) scale(.91)" d="M12 2l3.1 6.5 7.1 1-5.1 5 1.2 7-6.3-3.4-6.3 3.4 1.2-7-5.1-5 7.1-1z" fill="none" stroke="#d99a20" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text id="count" x="89" y="33" font-size="26" text-anchor="middle" font-weight="700">42</text>
+  <text x="74" y="55" font-size="14" text-anchor="middle">Stars earned</text>
+</svg>

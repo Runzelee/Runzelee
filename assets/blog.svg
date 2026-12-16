@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="73" height="28" viewBox="0 0 73 28">
+  <rect width="73" height="28" rx="6" fill="#7052bc"/>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+    <path d="M11 20V9a2 2 0 0 1 2-2h10v11H13a2 2 0 1 0 0 4h10v-4M15 11h5m-5 3h3"/>
+  </g>
+  <text x="49" y="19" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#fff">Blog</text>
+</svg>

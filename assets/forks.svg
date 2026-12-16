@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="72" viewBox="0 0 148 72">
+  <style>text{font-family:Arial,sans-serif;fill:#505d70}@media(prefers-color-scheme:dark){text{fill:#b5c1d1}}</style>
+  <rect width="148" height="72" rx="10" fill="#a371f7" fill-opacity=".095"/>
+  <path transform="translate(44 13) scale(.91)" d="M8 5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M21 5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M14.5 19a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M5.5 8v1a3 3 0 0 0 3 3h7a3 3 0 0 0 3-3V8M12 12v4" fill="none" stroke="#a371f7" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text id="count" x="89" y="33" font-size="26" text-anchor="middle" font-weight="700">6</text>
+  <text x="74" y="55" font-size="14" text-anchor="middle">Forks</text>
+</svg>

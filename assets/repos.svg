@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="72" viewBox="0 0 148 72">
+  <style>text{font-family:Arial,sans-serif;fill:#505d70}@media(prefers-color-scheme:dark){text{fill:#b5c1d1}}</style>
+  <rect width="148" height="72" rx="10" fill="#388bfd" fill-opacity=".095"/>
+  <path transform="translate(44 13) scale(.91)" d="M5 20V5a2 2 0 0 1 2-2h12v14H7a2 2 0 1 0 0 4h12v-4M9 7h5" fill="none" stroke="#388bfd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text id="count" x="89" y="33" font-size="26" text-anchor="middle" font-weight="700">24</text>
+  <text x="74" y="55" font-size="14" text-anchor="middle">Public repos</text>
+</svg>

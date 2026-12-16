@@ -1,0 +1,25 @@
+name: Refresh public profile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * 1'
+permissions:
+  contents: write
+jobs:
+  refresh:
+    if: github.repository == 'Runzelee/Runzelee'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read public GitHub data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/profile.py
+      - name: Save changed statistics and project updates
+        run: |
+          git add README.md assets/{repos,stars,forks,languages}.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh public project activity"
+          git push
