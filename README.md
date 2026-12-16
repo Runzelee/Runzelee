@@ -2,8 +2,7 @@
 
 <p align="center">
   <strong>Electrical Control Lead</strong> at <strong>SmartRobot (SR)</strong>, SDUST’s RoboMaster team.<br>
-  I write firmware for robots and build tools for debugging microcontrollers.<br>
-  I’m also interested in AI workflows and developing software for Linux and Android.
+  I build robot firmware and MCU debugging tools while exploring AI workflows, Linux development, and Android internals.
 </p>
 
 <p align="center">
