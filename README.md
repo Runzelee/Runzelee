@@ -45,8 +45,8 @@
   <img src="./assets/languages.svg" alt="Languages: 9">
 </p>
 
+- `Dec 16, 2026` &nbsp; Released [MCU AI Debug v0.1.6](https://github.com/Runzelee/mcu-ai-debug/releases/tag/v0.1.6)
 - `Dec 15, 2026` &nbsp; Released [Switchyard v0.1.0](https://github.com/Runzelee/switchyard/releases/tag/v0.1.0)
-- `Oct 02, 2026` &nbsp; Released [MCU AI Debug v0.1.5](https://github.com/Runzelee/mcu-ai-debug/releases/tag/v0.1.5)
 - `Aug 10, 2026` &nbsp; Updated [Open Master Controller](https://github.com/Runzelee/open_master_controller/commit/b89fc5314915de976e887e8f5b11a79f7416539b)
 
 <!-- stats:end -->
