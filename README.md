@@ -39,7 +39,7 @@
 
 <!-- stats:start -->
 <p align="center">
-  <img src="./assets/repos.svg" alt="Public repos: 24">
+  <img src="./assets/repos.svg" alt="Public repos: 25">
   <img src="./assets/stars.svg" alt="Stars earned: 42">
   <img src="./assets/forks.svg" alt="Forks: 6">
   <img src="./assets/languages.svg" alt="Languages: 9">
